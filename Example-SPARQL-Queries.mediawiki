@@ -5,7 +5,7 @@
 
 
 === Predicates ===
-You will have to substitute all colons in the predicate with <code>-3A</code>.
+You will have to substitute all colons in the predicate with <code>-3A</code> if you are using the Semantic MediaWiki SPARQL endpoint.
 
 List of useful predicates:
 {| class="wikitable"
