@@ -1,6 +1,6 @@
 === Recommended Prefix ===
 <pre>
-@PREFIX w : <http://http://localhost/smw/index.php/Special:URIResolver/> .
+@PREFIX w : <http://localhost/smw/index.php/Special:URIResolver/> .
 </pre>
 
 
