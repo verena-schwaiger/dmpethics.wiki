@@ -1,3 +1,5 @@
+[Application walkthrough](Application walkthrough)
+
 #### MediaWiki
 [Example SPARQL Queries](Example-SPARQL-Queries)
 
