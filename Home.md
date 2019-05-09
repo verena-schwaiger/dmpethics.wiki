@@ -1,2 +1,1 @@
-
-Wiki
+This wiki contains information on the used ontology and MediaWiki setup.
