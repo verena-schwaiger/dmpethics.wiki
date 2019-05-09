@@ -9,7 +9,7 @@ This prefix should be changed in all queries according to the install location o
 
 
 ## Predicates 
-You will have to substitute all colons in the predicate with <code>-3A</code>.
+You will have to substitute all colons in the predicate with <code>-3A</code> when applying the queries on a Sematic MediaWiki with RDIO.
 
 List of useful predicates:
 
