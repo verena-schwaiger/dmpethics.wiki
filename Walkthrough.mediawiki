@@ -1,0 +1,5 @@
+==== Answer a questionnaire to determine potential ethics concerns ====
+==== Create/update/delete studies ====
+==== Use a checklist that shows documents to submit ====
+==== Find similar studies ====
+==== Browse and query public study data ====
