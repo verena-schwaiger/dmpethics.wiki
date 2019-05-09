@@ -11,7 +11,18 @@ This prefix should be changed in all queries according to the install location o
 ## Predicates 
 You will have to substitute all colons in the predicate with <code>-3A</code>.
 
-List of all predicates:
+List of useful predicates:
+
+| Predicate | Property | Explanation |
+| ------------- | ------------- | ------------- |
+| w:Property-3ADuo-3Ais_about | Duo:is about | Topics, keywords
+| w:Property-3AMaeo-3AFileType| Maeo:FileType | File type (consent form, ...)
+| w:Property-3AMaeo-3AhasDecision| Maeo:hasDecision| Approval decision (approved, pending, rejected)
+| w:Property-3AMaeo-3AhasEthicalConcern| Maeo:hasEthicalConcern| Potential ethical concerns (prisoners, minors, ...)
+| w:Property-3A-Maeo-3AhasPID| Maeo:hasPID| PID
+| w:Property-3AOcre-3Aexecuted_at| Ocre:executed at | Institution names (universities, hospitals, ...)
+| w:Property-3AOcre-3Ahas_actor| Ocre:has actor| Involved researchers, assistants,...
+| w:Property-3AOcre-3Ahas_country| Ocre:has country | Involved country
 
 
 ## Example queries
